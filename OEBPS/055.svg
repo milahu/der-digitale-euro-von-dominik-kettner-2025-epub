@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1550 2376"
+ width="1550" height="2376"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1550" height="2376" preserveAspectRatio="none" xlink:href="images/055.avif"/>
+<text x="1199.0" y="151.0" xml:space="preserve"> </text>
+<text x="1199.0" y="152.0">
+  <tspan x="1199.0" y="167.75" font-size="31.5px" textLength="105.5" lengthAdjust="spacingAndGlyphs">Angriff</tspan>
+  <tspan x="1316.0" y="165.25" font-size="24.5px" textLength="36.0" lengthAdjust="spacingAndGlyphs">#3</tspan>
+  <tspan x="193.5" y="311.25" font-size="26.5px" textLength="89.0" lengthAdjust="spacingAndGlyphs">Nenn</tspan>
+  <tspan x="294.0" y="311.25" font-size="26.5px" textLength="56.5" lengthAdjust="spacingAndGlyphs">mir</tspan>
+  <tspan x="362.5" y="311.25" font-size="27.5px" textLength="49.0" lengthAdjust="spacingAndGlyphs">ein</tspan>
+  <tspan x="424.0" y="317.25" font-size="31.5px" textLength="85.0" lengthAdjust="spacingAndGlyphs">gutes</tspan>
+  <tspan x="522.0" y="313.25" font-size="34.5px" textLength="138.0" lengthAdjust="spacingAndGlyphs">Produkt,</tspan>
+  <tspan x="674.0" y="310.5" font-size="29.0px" textLength="53.0" lengthAdjust="spacingAndGlyphs">das</tspan>
+  <tspan x="739.5" y="310.25" font-size="28.5px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="800.5" y="310.5" font-size="29.0px" textLength="238.5" lengthAdjust="spacingAndGlyphs">Planwirtschaft</tspan>
+  <tspan x="1049.5" y="314.75" font-size="36.5px" textLength="249.5" lengthAdjust="spacingAndGlyphs">hervorgebracht</tspan>
+  <tspan x="193.5" y="368.5" font-size="29.0px" textLength="58.0" lengthAdjust="spacingAndGlyphs">hat.</tspan>
+  <tspan x="275.0" y="369.25" font-size="27.5px" textLength="32.5" lengthAdjust="spacingAndGlyphs">Je</tspan>
+  <tspan x="329.0" y="368.5" font-size="29.0px" textLength="94.5" lengthAdjust="spacingAndGlyphs">höher</tspan>
+  <tspan x="445.0" y="368.5" font-size="29.0px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="517.5" y="373.25" font-size="35.5px" textLength="196.5" lengthAdjust="spacingAndGlyphs">Staatsquote,</tspan>
+  <tspan x="738.0" y="368.25" font-size="28.5px" textLength="85.0" lengthAdjust="spacingAndGlyphs">desto</tspan>
+  <tspan x="845.0" y="368.0" font-size="29.0px" textLength="130.5" lengthAdjust="spacingAndGlyphs">lebloser</tspan>
+  <tspan x="997.0" y="369.0" font-size="27.0px" textLength="66.5" lengthAdjust="spacingAndGlyphs">eine</tspan>
+  <tspan x="1086.0" y="368.25" font-size="29.5px" textLength="210.5" lengthAdjust="spacingAndGlyphs">Gesellschaft.</tspan>
+  <tspan x="193.5" y="426.5" font-size="29.0px" textLength="100.0" lengthAdjust="spacingAndGlyphs">Willst</tspan>
+  <tspan x="305.0" y="426.25" font-size="28.5px" textLength="39.5" lengthAdjust="spacingAndGlyphs">du</tspan>
+  <tspan x="356.5" y="426.5" font-size="29.0px" textLength="53.5" lengthAdjust="spacingAndGlyphs">das</tspan>
+  <tspan x="422.5" y="426.0" font-size="29.0px" textLength="47.0" lengthAdjust="spacingAndGlyphs">für</tspan>
+  <tspan x="481.0" y="426.25" font-size="28.5px" textLength="87.5" lengthAdjust="spacingAndGlyphs">deine</tspan>
+  <tspan x="581.0" y="426.25" font-size="28.5px" textLength="131.5" lengthAdjust="spacingAndGlyphs">Kinder?</tspan>
+  <tspan x="1321.0" y="2240.0" font-size="26.0px" textLength="38.0" lengthAdjust="spacingAndGlyphs">55</tspan>
+</text>
+</svg>

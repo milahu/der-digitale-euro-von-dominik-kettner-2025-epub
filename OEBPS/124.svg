@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1536 2355"
+ width="1536" height="2355"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1536" height="2355" preserveAspectRatio="none" xlink:href="images/124.avif"/>
+<text x="185.0" y="126.5" xml:space="preserve"> </text>
+<text x="185.0" y="127.5">
+  <tspan x="185.0" y="141.0" font-size="24.0px" textLength="49.5" lengthAdjust="spacingAndGlyphs">Der</tspan>
+  <tspan x="246.0" y="143.5" font-size="32.0px" textLength="112.0" lengthAdjust="spacingAndGlyphs">digitale</tspan>
+  <tspan x="371.0" y="141.0" font-size="24.0px" textLength="66.0" lengthAdjust="spacingAndGlyphs">Euro</tspan>
+  <tspan x="239.5" y="286.75" font-size="28.5px" textLength="78.5" lengthAdjust="spacingAndGlyphs">nach</tspan>
+  <tspan x="330.0" y="286.75" font-size="28.5px" textLength="101.5" lengthAdjust="spacingAndGlyphs">Dubai</tspan>
+  <tspan x="443.0" y="291.0" font-size="37.0px" textLength="109.0" lengthAdjust="spacingAndGlyphs">bringt,</tspan>
+  <tspan x="566.5" y="289.5" font-size="23.0px" textLength="78.5" lengthAdjust="spacingAndGlyphs">samt</tspan>
+  <tspan x="657.0" y="290.25" font-size="32.5px" textLength="104.0" lengthAdjust="spacingAndGlyphs">Louis,</tspan>
+  <tspan x="774.5" y="286.75" font-size="28.5px" textLength="53.0" lengthAdjust="spacingAndGlyphs">der</tspan>
+  <tspan x="838.0" y="286.75" font-size="28.5px" textLength="159.5" lengthAdjust="spacingAndGlyphs">weiterhin</tspan>
+  <tspan x="1010.0" y="286.75" font-size="28.5px" textLength="89.5" lengthAdjust="spacingAndGlyphs">sechs</tspan>
+  <tspan x="1112.0" y="286.75" font-size="28.5px" textLength="87.5" lengthAdjust="spacingAndGlyphs">Jahre</tspan>
+  <tspan x="1209.5" y="291.75" font-size="35.5px" textLength="76.5" lengthAdjust="spacingAndGlyphs">jung</tspan>
+  <tspan x="1298.5" y="290.25" font-size="32.5px" textLength="47.0" lengthAdjust="spacingAndGlyphs">ist,</tspan>
+  <tspan x="239.5" y="344.25" font-size="28.5px" textLength="83.5" lengthAdjust="spacingAndGlyphs">nicht</tspan>
+  <tspan x="336.0" y="345.0" font-size="27.0px" textLength="48.0" lengthAdjust="spacingAndGlyphs">36.</tspan>
+  <tspan x="300.5" y="401.75" font-size="28.5px" textLength="106.0" lengthAdjust="spacingAndGlyphs">»Alles</tspan>
+  <tspan x="420.0" y="406.0" font-size="37.0px" textLength="109.0" lengthAdjust="spacingAndGlyphs">okay«,</tspan>
+  <tspan x="544.0" y="409.75" font-size="29.5px" textLength="71.5" lengthAdjust="spacingAndGlyphs">sage</tspan>
+  <tspan x="628.5" y="404.5" font-size="34.0px" textLength="58.5" lengthAdjust="spacingAndGlyphs">ich,</tspan>
+  <tspan x="702.0" y="401.75" font-size="28.5px" textLength="78.0" lengthAdjust="spacingAndGlyphs">»hab</tspan>
+  <tspan x="793.0" y="406.25" font-size="19.5px" textLength="55.0" lengthAdjust="spacingAndGlyphs">nur</tspan>
+  <tspan x="860.5" y="402.0" font-size="29.0px" textLength="135.5" lengthAdjust="spacingAndGlyphs">schlecht</tspan>
+  <tspan x="1008.5" y="407.25" font-size="34.5px" textLength="178.0" lengthAdjust="spacingAndGlyphs">geträumt.«</tspan>
+  <tspan x="190.5" y="2212.25" font-size="26.5px" textLength="59.5" lengthAdjust="spacingAndGlyphs">124</tspan>
+</text>
+</svg>

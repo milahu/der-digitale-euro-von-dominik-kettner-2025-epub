@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1602 2385"
+ width="1602" height="2385"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1602" height="2385" preserveAspectRatio="none" xlink:href="images/248.avif"/>
+<text x="99.0" y="802.0" xml:space="preserve"> </text>
+<text x="99.0" y="803.0">
+  <tspan x="99.0" y="812.25" font-size="8.5px" textLength="205.5" lengthAdjust="spacingAndGlyphs">AN</tspan>
+  <tspan x="374.0" y="810.0" font-size="9.0px" textLength="144.0" lengthAdjust="spacingAndGlyphs">N</tspan>
+  <tspan x="967.0" y="807.75" font-size="7.5px" textLength="357.0" lengthAdjust="spacingAndGlyphs">N</tspan>
+  <tspan x="1344.5" y="807.0" font-size="6.0px" textLength="21.0" lengthAdjust="spacingAndGlyphs">gis</tspan>
+  <tspan x="1382.5" y="807.0" font-size="6.0px" textLength="20.5" lengthAdjust="spacingAndGlyphs">ade</tspan>
+  <tspan x="1430.5" y="807.0" font-size="4.0px" textLength="9.5" lengthAdjust="spacingAndGlyphs">ET</tspan>
+  <tspan x="1464.0" y="806.0" font-size="6.0px" textLength="64.5" lengthAdjust="spacingAndGlyphs">EL</tspan>
+  <tspan x="90.5" y="1036.75" font-size="13.5px" textLength="746.0" lengthAdjust="spacingAndGlyphs">N</tspan>
+  <tspan x="861.5" y="1033.75" font-size="6.5px" textLength="17.5" lengthAdjust="spacingAndGlyphs">he</tspan>
+  <tspan x="887.0" y="1033.25" font-size="6.5px" textLength="46.0" lengthAdjust="spacingAndGlyphs">FS</tspan>
+  <tspan x="950.5" y="1034.25" font-size="3.5px" textLength="10.5" lengthAdjust="spacingAndGlyphs">ii</tspan>
+  <tspan x="1008.0" y="1035.0" font-size="2.0px" textLength="19.5" lengthAdjust="spacingAndGlyphs">RE</tspan>
+  <tspan x="1052.0" y="1032.0" font-size="7.0px" textLength="37.5" lengthAdjust="spacingAndGlyphs">TT</tspan>
+  <tspan x="1113.0" y="1032.75" font-size="7.5px" textLength="11.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="1150.0" y="1030.25" font-size="1.5px" textLength="1.5" lengthAdjust="spacingAndGlyphs">RR</tspan>
+  <tspan x="1163.0" y="1031.25" font-size="4.5px" textLength="4.0" lengthAdjust="spacingAndGlyphs">Ee</tspan>
+  <tspan x="1178.5" y="1032.5" font-size="1.0px" textLength="1.0" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="1196.0" y="1032.0" font-size="6.0px" textLength="26.0" lengthAdjust="spacingAndGlyphs">TE</tspan>
+  <tspan x="1246.5" y="1031.5" font-size="6.0px" textLength="57.0" lengthAdjust="spacingAndGlyphs">ee</tspan>
+  <tspan x="1344.5" y="1031.0" font-size="6.0px" textLength="17.0" lengthAdjust="spacingAndGlyphs">a</tspan>
+  <tspan x="1386.5" y="1030.5" font-size="7.0px" textLength="47.0" lengthAdjust="spacingAndGlyphs">Am</tspan>
+  <tspan x="1462.0" y="1028.25" font-size="2.5px" textLength="7.0" lengthAdjust="spacingAndGlyphs">ST</tspan>
+  <tspan x="1478.0" y="1030.0" font-size="6.0px" textLength="39.0" lengthAdjust="spacingAndGlyphs">RR</tspan>
+</text>
+</svg>

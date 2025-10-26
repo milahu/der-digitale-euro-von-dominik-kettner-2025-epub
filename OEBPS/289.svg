@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1586 2480"
+ width="1586" height="2480"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1586" height="2480" preserveAspectRatio="none" xlink:href="images/289.avif"/>
+<text x="423.0" y="97.5" xml:space="preserve"> </text>
+<text x="423.0" y="98.5">
+  <tspan x="423.0" y="125.5" font-size="53.0px" textLength="343.0" lengthAdjust="spacingAndGlyphs">DOMINIK</tspan>
+  <tspan x="801.5" y="125.0" font-size="53.0px" textLength="361.5" lengthAdjust="spacingAndGlyphs">KETTNER</tspan>
+  <tspan x="129.5" y="1111.25" font-size="67.5px" textLength="152.5" lengthAdjust="spacingAndGlyphs">DIE</tspan>
+  <tspan x="328.5" y="1101.25" font-size="88.5px" textLength="409.5" lengthAdjust="spacingAndGlyphs">GROBTE</tspan>
+  <tspan x="785.0" y="1110.75" font-size="69.5px" textLength="668.5" lengthAdjust="spacingAndGlyphs">ENTEIGNUNG</tspan>
+  <tspan x="342.0" y="1207.25" font-size="67.5px" textLength="190.0" lengthAdjust="spacingAndGlyphs">DER</tspan>
+  <tspan x="576.0" y="1206.5" font-size="70.0px" textLength="665.0" lengthAdjust="spacingAndGlyphs">GESCHICHTE</tspan>
+  <tspan x="394.0" y="1291.75" font-size="34.5px" textLength="70.0" lengthAdjust="spacingAndGlyphs">Wie</tspan>
+  <tspan x="477.0" y="1291.75" font-size="34.5px" textLength="57.0" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="547.0" y="1291.75" font-size="33.5px" textLength="78.0" lengthAdjust="spacingAndGlyphs">EZB</tspan>
+  <tspan x="637.5" y="1291.5" font-size="35.0px" textLength="61.0" lengthAdjust="spacingAndGlyphs">mit</tspan>
+  <tspan x="709.5" y="1292.25" font-size="34.5px" textLength="86.0" lengthAdjust="spacingAndGlyphs">dem</tspan>
+  <tspan x="808.5" y="1296.25" font-size="45.5px" textLength="163.5" lengthAdjust="spacingAndGlyphs">digitalen</tspan>
+  <tspan x="984.5" y="1291.25" font-size="35.5px" textLength="88.0" lengthAdjust="spacingAndGlyphs">Euro</tspan>
+  <tspan x="1084.5" y="1291.5" font-size="36.0px" textLength="107.5" lengthAdjust="spacingAndGlyphs">deine</tspan>
+  <tspan x="367.0" y="1350.25" font-size="42.5px" textLength="158.5" lengthAdjust="spacingAndGlyphs">Zukunft,</tspan>
+  <tspan x="542.5" y="1351.25" font-size="44.5px" textLength="228.0" lengthAdjust="spacingAndGlyphs">Ersparnisse</tspan>
+  <tspan x="782.0" y="1347.0" font-size="35.0px" textLength="75.5" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="868.0" y="1346.25" font-size="36.5px" textLength="145.5" lengthAdjust="spacingAndGlyphs">Freiheit</tspan>
+  <tspan x="1022.0" y="1350.75" font-size="45.5px" textLength="194.0" lengthAdjust="spacingAndGlyphs">gefährdet</tspan>
+  <tspan x="636.5" y="2351.5" font-size="59.0px" textLength="301.5" lengthAdjust="spacingAndGlyphs">NXTIALT</tspan>
+</text>
+</svg>

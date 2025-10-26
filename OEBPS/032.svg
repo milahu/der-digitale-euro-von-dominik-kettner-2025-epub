@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1544 2350"
+ width="1544" height="2350"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1544" height="2350" preserveAspectRatio="none" xlink:href="images/032.avif"/>
+<text x="190.5" y="127.0" xml:space="preserve"> </text>
+<text x="190.5" y="128.0">
+  <tspan x="190.5" y="141.5" font-size="24.0px" textLength="49.5" lengthAdjust="spacingAndGlyphs">Der</tspan>
+  <tspan x="251.5" y="144.0" font-size="32.0px" textLength="110.5" lengthAdjust="spacingAndGlyphs">digitale</tspan>
+  <tspan x="375.5" y="141.0" font-size="24.0px" textLength="65.0" lengthAdjust="spacingAndGlyphs">Euro</tspan>
+</text>
+<text x="303.0" y="268.0" xml:space="preserve"> </text>
+<text x="303.0" y="269.0">
+  <tspan x="303.0" y="286.75" font-size="27.5px" textLength="95.0" lengthAdjust="spacingAndGlyphs">Wenn</tspan>
+  <tspan x="420.0" y="290.0" font-size="19.0px" textLength="54.0" lengthAdjust="spacingAndGlyphs">nur</tspan>
+  <tspan x="496.0" y="285.25" font-size="28.5px" textLength="39.5" lengthAdjust="spacingAndGlyphs">du</tspan>
+  <tspan x="556.0" y="287.5" font-size="34.0px" textLength="249.0" lengthAdjust="spacingAndGlyphs">vorbeikommst,</tspan>
+  <tspan x="826.5" y="289.25" font-size="35.5px" textLength="39.0" lengthAdjust="spacingAndGlyphs">ja.</tspan>
+  <tspan x="890.0" y="285.0" font-size="27.0px" textLength="125.5" lengthAdjust="spacingAndGlyphs">Kommt</tspan>
+  <tspan x="1037.5" y="284.5" font-size="27.0px" textLength="49.0" lengthAdjust="spacingAndGlyphs">ein</tspan>
+  <tspan x="1109.0" y="287.25" font-size="32.5px" textLength="134.5" lengthAdjust="spacingAndGlyphs">Zweiter,</tspan>
+  <tspan x="1267.5" y="283.25" font-size="28.5px" textLength="77.0" lengthAdjust="spacingAndGlyphs">auch</tspan>
+  <tspan x="245.0" y="344.0" font-size="29.0px" textLength="87.5" lengthAdjust="spacingAndGlyphs">noch.</tspan>
+  <tspan x="350.5" y="344.5" font-size="27.0px" textLength="153.5" lengthAdjust="spacingAndGlyphs">Kommen</tspan>
+  <tspan x="521.0" y="343.25" font-size="28.5px" textLength="67.5" lengthAdjust="spacingAndGlyphs">sehr</tspan>
+  <tspan x="603.5" y="345.75" font-size="34.5px" textLength="89.0" lengthAdjust="spacingAndGlyphs">viele,</tspan>
+  <tspan x="710.0" y="342.5" font-size="29.0px" textLength="75.5" lengthAdjust="spacingAndGlyphs">wird</tspan>
+  <tspan x="802.0" y="347.25" font-size="19.5px" textLength="32.0" lengthAdjust="spacingAndGlyphs">es</tspan>
+  <tspan x="851.5" y="342.5" font-size="29.0px" textLength="95.5" lengthAdjust="spacingAndGlyphs">schon</tspan>
+  <tspan x="963.0" y="346.25" font-size="37.5px" textLength="244.0" lengthAdjust="spacingAndGlyphs">problematisch.</tspan>
+  <tspan x="1225.5" y="342.5" font-size="27.0px" textLength="119.0" lengthAdjust="spacingAndGlyphs">Kämen</tspan>
+  <tspan x="245.0" y="402.0" font-size="29.0px" textLength="57.5" lengthAdjust="spacingAndGlyphs">alle</tspan>
+  <tspan x="316.5" y="406.25" font-size="2.5px" textLength="21.5" lengthAdjust="spacingAndGlyphs">—</tspan>
+  <tspan x="350.5" y="402.5" font-size="27.0px" textLength="59.0" lengthAdjust="spacingAndGlyphs">wie</tspan>
+  <tspan x="424.0" y="401.25" font-size="28.5px" textLength="50.0" lengthAdjust="spacingAndGlyphs">bei</tspan>
+  <tspan x="489.5" y="402.0" font-size="27.0px" textLength="99.5" lengthAdjust="spacingAndGlyphs">einem</tspan>
+  <tspan x="604.0" y="407.75" font-size="31.5px" textLength="206.5" lengthAdjust="spacingAndGlyphs">sogenannten</tspan>
+  <tspan x="825.5" y="400.5" font-size="29.0px" textLength="87.0" lengthAdjust="spacingAndGlyphs">Bank</tspan>
+  <tspan x="927.0" y="401.0" font-size="27.0px" textLength="67.5" lengthAdjust="spacingAndGlyphs">Run</tspan>
+  <tspan x="1008.0" y="404.75" font-size="2.5px" textLength="21.5" lengthAdjust="spacingAndGlyphs">—</tspan>
+  <tspan x="1042.5" y="400.0" font-size="29.0px" textLength="97.0" lengthAdjust="spacingAndGlyphs">bricht</tspan>
+  <tspan x="1154.5" y="400.0" font-size="29.0px" textLength="53.0" lengthAdjust="spacingAndGlyphs">das</tspan>
+  <tspan x="1224.5" y="404.75" font-size="35.5px" textLength="120.0" lengthAdjust="spacingAndGlyphs">System</tspan>
+  <tspan x="245.0" y="463.75" font-size="19.5px" textLength="184.5" lengthAdjust="spacingAndGlyphs">zusammen.</tspan>
+</text>
+<text x="303.0" y="500.0" xml:space="preserve"> </text>
+<text x="303.0" y="501.0">
+  <tspan x="303.0" y="517.5" font-size="27.0px" textLength="69.0" lengthAdjust="spacingAndGlyphs">Was</tspan>
+  <tspan x="385.5" y="517.0" font-size="27.0px" textLength="110.0" lengthAdjust="spacingAndGlyphs">meinst</tspan>
+  <tspan x="508.0" y="519.0" font-size="34.0px" textLength="48.0" lengthAdjust="spacingAndGlyphs">du,</tspan>
+  <tspan x="569.5" y="517.0" font-size="27.0px" textLength="59.0" lengthAdjust="spacingAndGlyphs">wie</tspan>
+  <tspan x="641.0" y="516.0" font-size="29.0px" textLength="61.0" lengthAdjust="spacingAndGlyphs">viel</tspan>
+  <tspan x="715.5" y="516.75" font-size="26.5px" textLength="126.0" lengthAdjust="spacingAndGlyphs">Prozent</tspan>
+  <tspan x="854.0" y="515.75" font-size="28.5px" textLength="52.0" lengthAdjust="spacingAndGlyphs">der</tspan>
+  <tspan x="919.0" y="522.25" font-size="31.5px" textLength="155.0" lengthAdjust="spacingAndGlyphs">gesamten</tspan>
+  <tspan x="1087.0" y="519.5" font-size="37.0px" textLength="147.0" lengthAdjust="spacingAndGlyphs">Einlagen</tspan>
+  <tspan x="1245.0" y="519.75" font-size="2.5px" textLength="21.5" lengthAdjust="spacingAndGlyphs">—</tspan>
+  <tspan x="1279.0" y="515.25" font-size="28.5px" textLength="64.5" lengthAdjust="spacingAndGlyphs">also</tspan>
+  <tspan x="245.0" y="574.25" font-size="28.5px" textLength="53.0" lengthAdjust="spacingAndGlyphs">des</tspan>
+  <tspan x="311.5" y="574.25" font-size="28.5px" textLength="113.0" lengthAdjust="spacingAndGlyphs">Geldes</tspan>
+  <tspan x="437.5" y="574.0" font-size="28.0px" textLength="39.5" lengthAdjust="spacingAndGlyphs">all</tspan>
+  <tspan x="490.0" y="574.0" font-size="28.0px" textLength="77.0" lengthAdjust="spacingAndGlyphs">ihrer</tspan>
+  <tspan x="579.5" y="573.75" font-size="28.5px" textLength="130.0" lengthAdjust="spacingAndGlyphs">Kunden</tspan>
+  <tspan x="720.5" y="578.0" font-size="2.0px" textLength="22.0" lengthAdjust="spacingAndGlyphs">—</tspan>
+  <tspan x="754.0" y="577.75" font-size="19.5px" textLength="83.0" lengthAdjust="spacingAndGlyphs">muss</tspan>
+  <tspan x="850.5" y="573.5" font-size="28.0px" textLength="48.0" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="912.5" y="573.25" font-size="28.5px" textLength="86.0" lengthAdjust="spacingAndGlyphs">Bank</tspan>
+  <tspan x="1010.0" y="573.25" font-size="28.5px" textLength="178.0" lengthAdjust="spacingAndGlyphs">tatsächlich</tspan>
+  <tspan x="1201.0" y="573.25" font-size="28.5px" textLength="43.5" lengthAdjust="spacingAndGlyphs">als</tspan>
+  <tspan x="1258.0" y="572.75" font-size="28.5px" textLength="85.5" lengthAdjust="spacingAndGlyphs">echte</tspan>
+  <tspan x="245.0" y="632.25" font-size="26.5px" textLength="131.5" lengthAdjust="spacingAndGlyphs">Reserve</tspan>
+  <tspan x="389.5" y="635.75" font-size="19.5px" textLength="52.0" lengthAdjust="spacingAndGlyphs">zur</tspan>
+  <tspan x="450.5" y="635.25" font-size="36.5px" textLength="198.0" lengthAdjust="spacingAndGlyphs">Auszahlung</tspan>
+  <tspan x="659.5" y="631.0" font-size="28.0px" textLength="174.5" lengthAdjust="spacingAndGlyphs">vorhalten?</tspan>
+</text>
+<text x="304.5" y="672.5" xml:space="preserve"> </text>
+<text x="304.5" y="673.5">
+  <tspan x="304.5" y="689.25" font-size="26.5px" textLength="38.5" lengthAdjust="spacingAndGlyphs">Es</tspan>
+  <tspan x="356.5" y="688.5" font-size="28.0px" textLength="67.5" lengthAdjust="spacingAndGlyphs">sind</tspan>
+  <tspan x="436.0" y="688.5" font-size="28.0px" textLength="112.0" lengthAdjust="spacingAndGlyphs">derzeit</tspan>
+  <tspan x="560.0" y="692.75" font-size="19.5px" textLength="54.0" lengthAdjust="spacingAndGlyphs">nur</tspan>
+  <tspan x="626.0" y="691.0" font-size="23.0px" textLength="92.5" lengthAdjust="spacingAndGlyphs">etwas</tspan>
+  <tspan x="730.5" y="693.0" font-size="35.0px" textLength="134.0" lengthAdjust="spacingAndGlyphs">weniger</tspan>
+  <tspan x="876.5" y="687.75" font-size="28.5px" textLength="43.5" lengthAdjust="spacingAndGlyphs">als</tspan>
+  <tspan x="936.0" y="688.5" font-size="26.0px" textLength="14.0" lengthAdjust="spacingAndGlyphs">1</tspan>
+  <tspan x="965.0" y="688.5" font-size="27.0px" textLength="133.5" lengthAdjust="spacingAndGlyphs">Prozent.</tspan>
+</text>
+<text x="304.5" y="730.0" xml:space="preserve"> </text>
+<text x="304.5" y="731.0">
+  <tspan x="304.5" y="746.5" font-size="27.0px" textLength="55.5" lengthAdjust="spacingAndGlyphs">Ein</tspan>
+  <tspan x="374.0" y="750.75" font-size="35.5px" textLength="143.5" lengthAdjust="spacingAndGlyphs">einziges,</tspan>
+  <tspan x="533.0" y="750.0" font-size="37.0px" textLength="157.5" lengthAdjust="spacingAndGlyphs">popeliges</tspan>
+  <tspan x="705.0" y="746.5" font-size="27.0px" textLength="126.0" lengthAdjust="spacingAndGlyphs">Prozent</tspan>
+  <tspan x="844.5" y="745.75" font-size="28.5px" textLength="53.0" lengthAdjust="spacingAndGlyphs">des</tspan>
+  <tspan x="912.5" y="745.5" font-size="29.0px" textLength="113.0" lengthAdjust="spacingAndGlyphs">Geldes</tspan>
+  <tspan x="1040.5" y="745.25" font-size="28.5px" textLength="73.0" lengthAdjust="spacingAndGlyphs">aller</tspan>
+  <tspan x="1127.0" y="745.25" font-size="28.5px" textLength="130.0" lengthAdjust="spacingAndGlyphs">Kunden</tspan>
+  <tspan x="1271.0" y="749.5" font-size="37.0px" textLength="73.5" lengthAdjust="spacingAndGlyphs">liegt</tspan>
+  <tspan x="244.0" y="804.0" font-size="28.0px" textLength="53.0" lengthAdjust="spacingAndGlyphs">bar</tspan>
+  <tspan x="315.0" y="808.25" font-size="19.5px" textLength="51.5" lengthAdjust="spacingAndGlyphs">zur</tspan>
+  <tspan x="381.5" y="807.75" font-size="36.5px" textLength="197.5" lengthAdjust="spacingAndGlyphs">Auszahlung</tspan>
+  <tspan x="596.5" y="803.75" font-size="28.5px" textLength="95.0" lengthAdjust="spacingAndGlyphs">bereit</tspan>
+  <tspan x="709.5" y="803.75" font-size="28.5px" textLength="72.5" lengthAdjust="spacingAndGlyphs">oder</tspan>
+  <tspan x="800.0" y="803.75" font-size="28.5px" textLength="96.0" lengthAdjust="spacingAndGlyphs">steckt</tspan>
+  <tspan x="914.0" y="804.25" font-size="26.5px" textLength="30.5" lengthAdjust="spacingAndGlyphs">in</tspan>
+  <tspan x="963.0" y="803.75" font-size="28.5px" textLength="58.0" lengthAdjust="spacingAndGlyphs">den</tspan>
+  <tspan x="1036.5" y="804.25" font-size="27.5px" textLength="193.5" lengthAdjust="spacingAndGlyphs">Automaten.</tspan>
+  <tspan x="1250.5" y="804.0" font-size="27.0px" textLength="92.5" lengthAdjust="spacingAndGlyphs">Diese</tspan>
+  <tspan x="246.0" y="865.5" font-size="37.0px" textLength="202.0" lengthAdjust="spacingAndGlyphs">»gesetzliche</tspan>
+  <tspan x="462.0" y="861.0" font-size="29.0px" textLength="437.0" lengthAdjust="spacingAndGlyphs">Mindestreservevorschrift«</tspan>
+  <tspan x="913.0" y="865.25" font-size="36.5px" textLength="88.0" lengthAdjust="spacingAndGlyphs">legen</tspan>
+  <tspan x="1014.5" y="861.0" font-size="29.0px" textLength="47.0" lengthAdjust="spacingAndGlyphs">für</tspan>
+  <tspan x="1074.0" y="861.25" font-size="28.5px" textLength="207.5" lengthAdjust="spacingAndGlyphs">Deutschland</tspan>
+  <tspan x="1294.5" y="861.25" font-size="28.5px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="245.0" y="923.25" font-size="36.5px" textLength="203.5" lengthAdjust="spacingAndGlyphs">Europäische</tspan>
+  <tspan x="465.5" y="919.25" font-size="28.5px" textLength="199.5" lengthAdjust="spacingAndGlyphs">Zentralbank</tspan>
+  <tspan x="681.0" y="923.25" font-size="35.5px" textLength="102.5" lengthAdjust="spacingAndGlyphs">(EZB)</tspan>
+  <tspan x="800.0" y="919.0" font-size="28.0px" textLength="61.5" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="877.5" y="919.25" font-size="28.5px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="942.5" y="919.25" font-size="28.5px" textLength="204.5" lengthAdjust="spacingAndGlyphs">Bundesbank</tspan>
+  <tspan x="1163.0" y="919.0" font-size="29.0px" textLength="66.5" lengthAdjust="spacingAndGlyphs">fest.</tspan>
+  <tspan x="1249.0" y="921.5" font-size="34.0px" textLength="43.5" lengthAdjust="spacingAndGlyphs">[1]</tspan>
+  <tspan x="1311.0" y="919.75" font-size="26.5px" textLength="32.5" lengthAdjust="spacingAndGlyphs">In</tspan>
+  <tspan x="245.0" y="977.25" font-size="28.5px" textLength="51.5" lengthAdjust="spacingAndGlyphs">der</tspan>
+  <tspan x="310.0" y="977.75" font-size="27.5px" textLength="101.0" lengthAdjust="spacingAndGlyphs">Praxis</tspan>
+  <tspan x="424.0" y="977.0" font-size="29.0px" textLength="99.0" lengthAdjust="spacingAndGlyphs">haben</tspan>
+  <tspan x="536.0" y="977.25" font-size="28.5px" textLength="48.0" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="597.5" y="977.75" font-size="27.5px" textLength="128.5" lengthAdjust="spacingAndGlyphs">meisten</tspan>
+  <tspan x="739.5" y="976.75" font-size="29.5px" textLength="201.5" lengthAdjust="spacingAndGlyphs">Bankfilialen</tspan>
+  <tspan x="955.0" y="985.0" font-size="29.0px" textLength="88.0" lengthAdjust="spacingAndGlyphs">sogar</tspan>
+  <tspan x="1056.5" y="977.0" font-size="29.0px" textLength="79.0" lengthAdjust="spacingAndGlyphs">noch</tspan>
+  <tspan x="1148.0" y="981.75" font-size="35.5px" textLength="134.5" lengthAdjust="spacingAndGlyphs">weniger</tspan>
+  <tspan x="1295.5" y="979.75" font-size="34.5px" textLength="46.0" lengthAdjust="spacingAndGlyphs">da,</tspan>
+  <tspan x="244.0" y="1034.75" font-size="28.5px" textLength="70.5" lengthAdjust="spacingAndGlyphs">weil</tspan>
+  <tspan x="330.0" y="1034.75" font-size="28.5px" textLength="48.0" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="393.5" y="1034.75" font-size="28.5px" textLength="125.5" lengthAdjust="spacingAndGlyphs">Banken</tspan>
+  <tspan x="533.5" y="1035.25" font-size="26.5px" textLength="54.0" lengthAdjust="spacingAndGlyphs">mit</tspan>
+  <tspan x="602.5" y="1034.75" font-size="28.5px" textLength="69.5" lengthAdjust="spacingAndGlyphs">dem</tspan>
+  <tspan x="687.5" y="1034.5" font-size="29.0px" textLength="136.5" lengthAdjust="spacingAndGlyphs">Großteil</tspan>
+  <tspan x="839.0" y="1034.75" font-size="28.5px" textLength="52.0" lengthAdjust="spacingAndGlyphs">der</tspan>
+  <tspan x="905.5" y="1038.75" font-size="36.5px" textLength="146.0" lengthAdjust="spacingAndGlyphs">Einlagen</tspan>
+  <tspan x="1067.0" y="1037.25" font-size="33.5px" textLength="141.5" lengthAdjust="spacingAndGlyphs">arbeiten,</tspan>
+  <tspan x="1225.0" y="1034.75" font-size="28.5px" textLength="64.5" lengthAdjust="spacingAndGlyphs">also</tspan>
+  <tspan x="1305.5" y="1039.0" font-size="19.0px" textLength="37.5" lengthAdjust="spacingAndGlyphs">an</tspan>
+  <tspan x="245.0" y="1092.0" font-size="28.0px" textLength="51.5" lengthAdjust="spacingAndGlyphs">der</tspan>
+  <tspan x="309.5" y="1092.75" font-size="26.5px" textLength="94.5" lengthAdjust="spacingAndGlyphs">Börse</tspan>
+  <tspan x="418.0" y="1092.5" font-size="27.0px" textLength="180.5" lengthAdjust="spacingAndGlyphs">investieren</tspan>
+  <tspan x="612.5" y="1091.75" font-size="28.5px" textLength="72.0" lengthAdjust="spacingAndGlyphs">oder</tspan>
+  <tspan x="697.5" y="1091.75" font-size="28.5px" textLength="130.0" lengthAdjust="spacingAndGlyphs">anderen</tspan>
+  <tspan x="841.0" y="1091.75" font-size="28.5px" textLength="130.0" lengthAdjust="spacingAndGlyphs">Kunden</tspan>
+  <tspan x="984.5" y="1091.75" font-size="28.5px" textLength="99.5" lengthAdjust="spacingAndGlyphs">davon</tspan>
+  <tspan x="1098.0" y="1091.75" font-size="28.5px" textLength="122.5" lengthAdjust="spacingAndGlyphs">Kredite</tspan>
+  <tspan x="1235.0" y="1096.0" font-size="36.0px" textLength="106.0" lengthAdjust="spacingAndGlyphs">geben,</tspan>
+  <tspan x="245.0" y="1153.75" font-size="19.5px" textLength="37.0" lengthAdjust="spacingAndGlyphs">an</tspan>
+  <tspan x="297.0" y="1149.25" font-size="28.5px" textLength="97.0" lengthAdjust="spacingAndGlyphs">denen</tspan>
+  <tspan x="409.0" y="1150.0" font-size="27.0px" textLength="43.5" lengthAdjust="spacingAndGlyphs">sie</tspan>
+  <tspan x="467.0" y="1149.75" font-size="26.5px" textLength="54.5" lengthAdjust="spacingAndGlyphs">mit</tspan>
+  <tspan x="534.5" y="1149.25" font-size="28.5px" textLength="100.5" lengthAdjust="spacingAndGlyphs">hohen</tspan>
+  <tspan x="650.0" y="1149.75" font-size="26.5px" textLength="111.0" lengthAdjust="spacingAndGlyphs">Zinsen</tspan>
+  <tspan x="775.5" y="1156.0" font-size="31.0px" textLength="51.5" lengthAdjust="spacingAndGlyphs">gut</tspan>
+  <tspan x="840.0" y="1149.25" font-size="28.5px" textLength="172.0" lengthAdjust="spacingAndGlyphs">verdienen.</tspan>
+  <tspan x="1029.0" y="1149.75" font-size="27.5px" textLength="106.5" lengthAdjust="spacingAndGlyphs">Genau</tspan>
+  <tspan x="1148.5" y="1153.5" font-size="3.0px" textLength="22.0" lengthAdjust="spacingAndGlyphs">—</tspan>
+  <tspan x="1184.0" y="1150.0" font-size="27.0px" textLength="43.0" lengthAdjust="spacingAndGlyphs">sie</tspan>
+  <tspan x="1242.5" y="1149.25" font-size="28.5px" textLength="100.5" lengthAdjust="spacingAndGlyphs">leihen</tspan>
+  <tspan x="245.5" y="1206.5" font-size="28.0px" textLength="65.0" lengthAdjust="spacingAndGlyphs">sich</tspan>
+  <tspan x="321.5" y="1207.25" font-size="26.5px" textLength="42.0" lengthAdjust="spacingAndGlyphs">im</tspan>
+  <tspan x="375.5" y="1206.5" font-size="28.0px" textLength="122.0" lengthAdjust="spacingAndGlyphs">Grunde</tspan>
+  <tspan x="509.5" y="1206.5" font-size="28.0px" textLength="68.5" lengthAdjust="spacingAndGlyphs">dein</tspan>
+  <tspan x="591.5" y="1206.5" font-size="28.0px" textLength="78.5" lengthAdjust="spacingAndGlyphs">Geld</tspan>
+  <tspan x="681.5" y="1206.5" font-size="28.0px" textLength="113.0" lengthAdjust="spacingAndGlyphs">zinslos</tspan>
+  <tspan x="806.5" y="1206.5" font-size="28.0px" textLength="61.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="878.0" y="1206.5" font-size="28.0px" textLength="154.5" lengthAdjust="spacingAndGlyphs">verleihen</tspan>
+  <tspan x="1044.5" y="1211.0" font-size="19.0px" textLength="31.5" lengthAdjust="spacingAndGlyphs">es</tspan>
+  <tspan x="1089.0" y="1211.25" font-size="19.5px" textLength="37.0" lengthAdjust="spacingAndGlyphs">an</tspan>
+  <tspan x="1138.0" y="1206.75" font-size="28.5px" textLength="108.5" lengthAdjust="spacingAndGlyphs">andere</tspan>
+  <tspan x="1259.0" y="1207.5" font-size="27.0px" textLength="83.0" lengthAdjust="spacingAndGlyphs">Kun-</tspan>
+  <tspan x="245.0" y="1263.5" font-size="28.0px" textLength="58.0" lengthAdjust="spacingAndGlyphs">den</tspan>
+  <tspan x="318.5" y="1268.25" font-size="18.5px" textLength="37.0" lengthAdjust="spacingAndGlyphs">zu</tspan>
+  <tspan x="370.5" y="1263.5" font-size="28.0px" textLength="100.5" lengthAdjust="spacingAndGlyphs">hohen</tspan>
+  <tspan x="487.0" y="1264.25" font-size="26.5px" textLength="119.0" lengthAdjust="spacingAndGlyphs">Zinsen.</tspan>
+  <tspan x="623.5" y="1264.25" font-size="26.5px" textLength="61.0" lengthAdjust="spacingAndGlyphs">Der</tspan>
+  <tspan x="699.0" y="1263.5" font-size="28.0px" textLength="222.5" lengthAdjust="spacingAndGlyphs">hochtrabende</tspan>
+  <tspan x="934.5" y="1263.75" font-size="28.5px" textLength="161.5" lengthAdjust="spacingAndGlyphs">Ausdruck</tspan>
+  <tspan x="1111.0" y="1263.75" font-size="28.5px" textLength="47.5" lengthAdjust="spacingAndGlyphs">für</tspan>
+  <tspan x="1173.5" y="1263.75" font-size="28.5px" textLength="83.0" lengthAdjust="spacingAndGlyphs">diese</tspan>
+  <tspan x="1271.0" y="1264.5" font-size="27.0px" textLength="71.0" lengthAdjust="spacingAndGlyphs">Vor-</tspan>
+  <tspan x="245.5" y="1325.25" font-size="36.5px" textLength="207.5" lengthAdjust="spacingAndGlyphs">gehensweise</tspan>
+  <tspan x="464.5" y="1320.75" font-size="28.5px" textLength="82.5" lengthAdjust="spacingAndGlyphs">heißt</tspan>
+  <tspan x="559.0" y="1325.0" font-size="37.0px" textLength="431.5" lengthAdjust="spacingAndGlyphs">»Mindestreserve-System«</tspan>
+  <tspan x="1002.5" y="1321.0" font-size="28.0px" textLength="61.5" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="1075.5" y="1323.5" font-size="34.0px" textLength="204.0" lengthAdjust="spacingAndGlyphs">funktioniert,</tspan>
+  <tspan x="1293.5" y="1325.5" font-size="20.0px" textLength="48.5" lengthAdjust="spacingAndGlyphs">so-</tspan>
+  <tspan x="244.5" y="1383.0" font-size="37.0px" textLength="88.0" lengthAdjust="spacingAndGlyphs">lange</tspan>
+  <tspan x="348.0" y="1378.75" font-size="28.5px" textLength="82.0" lengthAdjust="spacingAndGlyphs">nicht</tspan>
+  <tspan x="444.0" y="1383.0" font-size="37.0px" textLength="144.5" lengthAdjust="spacingAndGlyphs">plötzlich</tspan>
+  <tspan x="602.5" y="1378.75" font-size="28.5px" textLength="79.5" lengthAdjust="spacingAndGlyphs">viele</tspan>
+  <tspan x="698.0" y="1378.75" font-size="28.5px" textLength="129.5" lengthAdjust="spacingAndGlyphs">Kunden</tspan>
+  <tspan x="843.5" y="1383.0" font-size="37.0px" textLength="192.0" lengthAdjust="spacingAndGlyphs">gleichzeitig</tspan>
+  <tspan x="1051.0" y="1378.75" font-size="28.5px" textLength="45.0" lengthAdjust="spacingAndGlyphs">ihr</tspan>
+  <tspan x="1111.0" y="1379.0" font-size="29.0px" textLength="79.0" lengthAdjust="spacingAndGlyphs">Geld</tspan>
+  <tspan x="1205.5" y="1379.0" font-size="29.0px" textLength="137.0" lengthAdjust="spacingAndGlyphs">abheben</tspan>
+  <tspan x="245.0" y="1436.25" font-size="28.5px" textLength="149.5" lengthAdjust="spacingAndGlyphs">möchten.</tspan>
+  <tspan x="405.5" y="1437.0" font-size="27.0px" textLength="103.5" lengthAdjust="spacingAndGlyphs">Wieso</tspan>
+  <tspan x="521.0" y="1436.25" font-size="28.5px" textLength="108.5" lengthAdjust="spacingAndGlyphs">sollten</tspan>
+  <tspan x="640.5" y="1437.0" font-size="27.0px" textLength="43.5" lengthAdjust="spacingAndGlyphs">sie</tspan>
+  <tspan x="695.5" y="1436.25" font-size="28.5px" textLength="53.0" lengthAdjust="spacingAndGlyphs">das</tspan>
+  <tspan x="759.5" y="1439.0" font-size="23.0px" textLength="51.5" lengthAdjust="spacingAndGlyphs">tun</tspan>
+  <tspan x="821.0" y="1436.25" font-size="28.5px" textLength="62.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="894.0" y="1441.0" font-size="20.0px" textLength="34.0" lengthAdjust="spacingAndGlyphs">so</tspan>
+  <tspan x="940.0" y="1437.5" font-size="27.0px" textLength="87.5" lengthAdjust="spacingAndGlyphs">einen</tspan>
+  <tspan x="1038.5" y="1436.75" font-size="28.5px" textLength="87.0" lengthAdjust="spacingAndGlyphs">Bank</tspan>
+  <tspan x="1136.0" y="1437.5" font-size="27.0px" textLength="67.5" lengthAdjust="spacingAndGlyphs">Run</tspan>
+  <tspan x="1214.5" y="1437.5" font-size="27.0px" textLength="127.0" lengthAdjust="spacingAndGlyphs">starten?</tspan>
+  <tspan x="245.0" y="1492.5" font-size="28.0px" textLength="155.0" lengthAdjust="spacingAndGlyphs">Natürlich</tspan>
+  <tspan x="412.5" y="1492.75" font-size="27.5px" textLength="70.5" lengthAdjust="spacingAndGlyphs">weil</tspan>
+  <tspan x="497.0" y="1493.25" font-size="26.5px" textLength="43.0" lengthAdjust="spacingAndGlyphs">sie</tspan>
+  <tspan x="554.0" y="1492.75" font-size="27.5px" textLength="52.5" lengthAdjust="spacingAndGlyphs">das</tspan>
+  <tspan x="619.0" y="1493.5" font-size="26.0px" textLength="160.5" lengthAdjust="spacingAndGlyphs">Vertrauen</tspan>
+  <tspan x="793.0" y="1493.5" font-size="26.0px" textLength="30.5" lengthAdjust="spacingAndGlyphs">in</tspan>
+  <tspan x="836.5" y="1492.75" font-size="27.5px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="899.0" y="1492.75" font-size="27.5px" textLength="125.0" lengthAdjust="spacingAndGlyphs">Banken</tspan>
+  <tspan x="1036.5" y="1493.0" font-size="28.0px" textLength="156.0" lengthAdjust="spacingAndGlyphs">verlieren.</tspan>
+  <tspan x="1207.5" y="1493.0" font-size="28.0px" textLength="70.0" lengthAdjust="spacingAndGlyphs">Und</tspan>
+  <tspan x="1291.0" y="1493.0" font-size="28.0px" textLength="50.5" lengthAdjust="spacingAndGlyphs">da-</tspan>
+  <tspan x="245.0" y="1549.25" font-size="28.5px" textLength="47.0" lengthAdjust="spacingAndGlyphs">für</tspan>
+  <tspan x="310.5" y="1553.5" font-size="36.0px" textLength="62.5" lengthAdjust="spacingAndGlyphs">gibt</tspan>
+  <tspan x="391.5" y="1553.75" font-size="19.5px" textLength="32.0" lengthAdjust="spacingAndGlyphs">es</tspan>
+  <tspan x="442.5" y="1550.0" font-size="27.0px" textLength="107.5" lengthAdjust="spacingAndGlyphs">immer</tspan>
+  <tspan x="567.5" y="1549.5" font-size="28.0px" textLength="84.5" lengthAdjust="spacingAndGlyphs">mehr</tspan>
+  <tspan x="670.5" y="1556.0" font-size="31.0px" textLength="69.0" lengthAdjust="spacingAndGlyphs">gute</tspan>
+  <tspan x="759.0" y="1552.25" font-size="33.5px" textLength="131.0" lengthAdjust="spacingAndGlyphs">Gründe,</tspan>
+  <tspan x="910.5" y="1549.5" font-size="28.0px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="978.5" y="1549.5" font-size="28.0px" textLength="39.0" lengthAdjust="spacingAndGlyphs">du</tspan>
+  <tspan x="1036.0" y="1550.25" font-size="26.5px" textLength="42.5" lengthAdjust="spacingAndGlyphs">im</tspan>
+  <tspan x="1095.5" y="1550.5" font-size="27.0px" textLength="148.5" lengthAdjust="spacingAndGlyphs">Weiteren</tspan>
+  <tspan x="1263.0" y="1549.75" font-size="28.5px" textLength="79.0" lengthAdjust="spacingAndGlyphs">noch</tspan>
+  <tspan x="244.5" y="1606.5" font-size="28.0px" textLength="223.0" lengthAdjust="spacingAndGlyphs">kennenlernen</tspan>
+  <tspan x="478.5" y="1607.5" font-size="27.0px" textLength="90.5" lengthAdjust="spacingAndGlyphs">wirst.</tspan>
+</text>
+<text x="305.0" y="1648.0" xml:space="preserve"> </text>
+<text x="305.0" y="1649.0">
+  <tspan x="305.0" y="1665.75" font-size="33.5px" textLength="130.5" lengthAdjust="spacingAndGlyphs">»Aber«,</tspan>
+  <tspan x="448.5" y="1669.75" font-size="30.5px" textLength="98.5" lengthAdjust="spacingAndGlyphs">magst</tspan>
+  <tspan x="558.0" y="1663.0" font-size="28.0px" textLength="39.5" lengthAdjust="spacingAndGlyphs">du</tspan>
+  <tspan x="607.0" y="1667.75" font-size="34.5px" textLength="73.0" lengthAdjust="spacingAndGlyphs">jetzt</tspan>
+  <tspan x="691.5" y="1665.75" font-size="33.5px" textLength="126.5" lengthAdjust="spacingAndGlyphs">denken,</tspan>
+  <tspan x="832.5" y="1663.0" font-size="28.0px" textLength="102.0" lengthAdjust="spacingAndGlyphs">»heißt</tspan>
+  <tspan x="946.0" y="1667.5" font-size="19.0px" textLength="32.0" lengthAdjust="spacingAndGlyphs">es</tspan>
+  <tspan x="990.0" y="1663.25" font-size="27.5px" textLength="82.5" lengthAdjust="spacingAndGlyphs">nicht</tspan>
+  <tspan x="1083.5" y="1666.75" font-size="31.5px" textLength="114.5" lengthAdjust="spacingAndGlyphs">immer,</tspan>
+  <tspan x="1211.0" y="1663.25" font-size="27.5px" textLength="48.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="1272.0" y="1664.0" font-size="26.0px" textLength="69.5" lengthAdjust="spacingAndGlyphs">Ein-</tspan>
+  <tspan x="245.0" y="1723.5" font-size="36.0px" textLength="88.5" lengthAdjust="spacingAndGlyphs">lagen</tspan>
+  <tspan x="347.0" y="1720.25" font-size="26.5px" textLength="83.0" lengthAdjust="spacingAndGlyphs">seien</tspan>
+  <tspan x="444.0" y="1722.25" font-size="33.5px" textLength="104.0" lengthAdjust="spacingAndGlyphs">sicher,</tspan>
+  <tspan x="562.5" y="1719.5" font-size="28.0px" textLength="61.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="636.5" y="1719.5" font-size="28.0px" textLength="47.0" lengthAdjust="spacingAndGlyphs">für</tspan>
+  <tspan x="697.0" y="1719.5" font-size="28.0px" textLength="58.0" lengthAdjust="spacingAndGlyphs">den</tspan>
+  <tspan x="768.0" y="1722.25" font-size="33.5px" textLength="71.0" lengthAdjust="spacingAndGlyphs">Fall,</tspan>
+  <tspan x="854.5" y="1719.75" font-size="27.5px" textLength="69.0" lengthAdjust="spacingAndGlyphs">dass</tspan>
+  <tspan x="937.5" y="1719.75" font-size="28.5px" textLength="125.5" lengthAdjust="spacingAndGlyphs">Banken</tspan>
+  <tspan x="1076.0" y="1724.0" font-size="36.0px" textLength="199.5" lengthAdjust="spacingAndGlyphs">pleitegehen,</tspan>
+  <tspan x="1289.5" y="1720.0" font-size="28.0px" textLength="52.0" lengthAdjust="spacingAndGlyphs">be-</tspan>
+  <tspan x="245.0" y="1776.5" font-size="28.0px" textLength="143.5" lengthAdjust="spacingAndGlyphs">kommen</tspan>
+  <tspan x="400.0" y="1777.25" font-size="26.5px" textLength="55.5" lengthAdjust="spacingAndGlyphs">wir</tspan>
+  <tspan x="466.5" y="1780.75" font-size="19.5px" textLength="89.5" lengthAdjust="spacingAndGlyphs">unser</tspan>
+  <tspan x="568.0" y="1776.5" font-size="28.0px" textLength="78.5" lengthAdjust="spacingAndGlyphs">Geld</tspan>
+  <tspan x="658.5" y="1776.5" font-size="28.0px" textLength="184.5" lengthAdjust="spacingAndGlyphs">trotzdem?«</tspan>
+</text>
+<text x="304.0" y="1818.5" xml:space="preserve"> </text>
+<text x="304.0" y="1819.5">
+  <tspan x="304.0" y="1837.0" font-size="32.0px" textLength="41.0" lengthAdjust="spacingAndGlyphs">Ja,</tspan>
+  <tspan x="359.0" y="1837.75" font-size="19.5px" textLength="32.0" lengthAdjust="spacingAndGlyphs">es</tspan>
+  <tspan x="404.0" y="1837.5" font-size="36.0px" textLength="62.5" lengthAdjust="spacingAndGlyphs">gibt</tspan>
+  <tspan x="478.0" y="1837.75" font-size="36.5px" textLength="456.0" lengthAdjust="spacingAndGlyphs">Einlagensicherungssysteme</tspan>
+  <tspan x="946.5" y="1834.25" font-size="26.5px" textLength="30.5" lengthAdjust="spacingAndGlyphs">in</tspan>
+  <tspan x="989.0" y="1833.75" font-size="28.5px" textLength="214.0" lengthAdjust="spacingAndGlyphs">Deutschland.</tspan>
+  <tspan x="1217.0" y="1833.75" font-size="28.5px" textLength="125.0" lengthAdjust="spacingAndGlyphs">Banken</tspan>
+  <tspan x="245.5" y="1890.0" font-size="28.0px" textLength="106.0" lengthAdjust="spacingAndGlyphs">zahlen</tspan>
+  <tspan x="363.0" y="1890.75" font-size="26.5px" textLength="30.0" lengthAdjust="spacingAndGlyphs">in</tspan>
+  <tspan x="405.0" y="1894.25" font-size="36.5px" textLength="169.5" lengthAdjust="spacingAndGlyphs">freiwillige</tspan>
+  <tspan x="588.0" y="1894.25" font-size="36.5px" textLength="273.0" lengthAdjust="spacingAndGlyphs">Sicherungsfonds</tspan>
+  <tspan x="873.0" y="1894.0" font-size="32.0px" textLength="57.0" lengthAdjust="spacingAndGlyphs">ein,</tspan>
+  <tspan x="943.5" y="1890.5" font-size="28.0px" textLength="48.0" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="1003.0" y="1898.75" font-size="27.5px" textLength="52.0" lengthAdjust="spacingAndGlyphs">per</tspan>
+  <tspan x="1066.5" y="1891.25" font-size="26.5px" textLength="110.5" lengthAdjust="spacingAndGlyphs">Gesetz</tspan>
+  <tspan x="1189.0" y="1891.25" font-size="26.5px" textLength="42.0" lengthAdjust="spacingAndGlyphs">im</tspan>
+  <tspan x="1242.5" y="1891.5" font-size="27.0px" textLength="99.0" lengthAdjust="spacingAndGlyphs">Ernst-</tspan>
+  <tspan x="246.0" y="1946.75" font-size="28.5px" textLength="52.5" lengthAdjust="spacingAndGlyphs">fall</tspan>
+  <tspan x="309.0" y="1955.25" font-size="27.5px" textLength="53.0" lengthAdjust="spacingAndGlyphs">pro</tspan>
+  <tspan x="373.0" y="1947.0" font-size="28.0px" textLength="108.5" lengthAdjust="spacingAndGlyphs">Kunde</tspan>
+  <tspan x="492.5" y="1947.75" font-size="26.5px" textLength="87.5" lengthAdjust="spacingAndGlyphs">einen</tspan>
+  <tspan x="590.5" y="1952.0" font-size="35.0px" textLength="109.0" lengthAdjust="spacingAndGlyphs">Betrag</tspan>
+  <tspan x="709.0" y="1951.75" font-size="19.5px" textLength="61.0" lengthAdjust="spacingAndGlyphs">von</tspan>
+  <tspan x="779.5" y="1947.25" font-size="28.5px" textLength="47.0" lengthAdjust="spacingAndGlyphs">bis</tspan>
+  <tspan x="837.5" y="1952.0" font-size="19.0px" textLength="37.0" lengthAdjust="spacingAndGlyphs">zu</tspan>
+  <tspan x="888.0" y="1948.0" font-size="27.0px" textLength="57.0" lengthAdjust="spacingAndGlyphs">100</tspan>
+  <tspan x="953.0" y="1948.0" font-size="27.0px" textLength="59.5" lengthAdjust="spacingAndGlyphs">000</tspan>
+  <tspan x="1023.5" y="1948.25" font-size="26.5px" textLength="78.5" lengthAdjust="spacingAndGlyphs">Euro</tspan>
+  <tspan x="1113.0" y="1950.25" font-size="23.5px" textLength="101.0" lengthAdjust="spacingAndGlyphs">retten.</tspan>
+  <tspan x="1228.5" y="1950.0" font-size="33.0px" textLength="42.5" lengthAdjust="spacingAndGlyphs">[2]</tspan>
+  <tspan x="1284.0" y="1948.5" font-size="27.0px" textLength="57.5" lengthAdjust="spacingAndGlyphs">Die</tspan>
+  <tspan x="246.0" y="2008.0" font-size="37.0px" textLength="413.5" lengthAdjust="spacingAndGlyphs">Einlagensicherungsquote</tspan>
+  <tspan x="672.0" y="2008.0" font-size="36.0px" textLength="72.5" lengthAdjust="spacingAndGlyphs">liegt</tspan>
+  <tspan x="754.5" y="2004.0" font-size="28.0px" textLength="49.5" lengthAdjust="spacingAndGlyphs">bei</tspan>
+  <tspan x="815.5" y="2008.5" font-size="19.0px" textLength="54.5" lengthAdjust="spacingAndGlyphs">nur</tspan>
+  <tspan x="881.5" y="2007.25" font-size="32.5px" textLength="70.0" lengthAdjust="spacingAndGlyphs">0,77</tspan>
+  <tspan x="964.0" y="2005.0" font-size="27.0px" textLength="133.0" lengthAdjust="spacingAndGlyphs">Prozent.</tspan>
+  <tspan x="1110.5" y="2005.0" font-size="27.0px" textLength="62.5" lengthAdjust="spacingAndGlyphs">Das</tspan>
+  <tspan x="1184.5" y="2007.0" font-size="34.0px" textLength="90.5" lengthAdjust="spacingAndGlyphs">heißt,</tspan>
+  <tspan x="1288.5" y="2008.75" font-size="19.5px" textLength="54.0" lengthAdjust="spacingAndGlyphs">nur</tspan>
+  <tspan x="247.5" y="2061.75" font-size="26.5px" textLength="37.5" lengthAdjust="spacingAndGlyphs">77</tspan>
+  <tspan x="295.5" y="2061.5" font-size="27.0px" textLength="76.5" lengthAdjust="spacingAndGlyphs">Cent</tspan>
+  <tspan x="380.0" y="2065.5" font-size="19.0px" textLength="61.5" lengthAdjust="spacingAndGlyphs">von</tspan>
+  <tspan x="454.0" y="2061.5" font-size="27.0px" textLength="57.0" lengthAdjust="spacingAndGlyphs">100</tspan>
+  <tspan x="521.5" y="2061.75" font-size="26.5px" textLength="77.5" lengthAdjust="spacingAndGlyphs">Euro</tspan>
+  <tspan x="610.0" y="2061.0" font-size="28.0px" textLength="66.5" lengthAdjust="spacingAndGlyphs">sind</tspan>
+  <tspan x="686.0" y="2061.0" font-size="28.0px" textLength="176.0" lengthAdjust="spacingAndGlyphs">tatsächlich</tspan>
+  <tspan x="871.5" y="2060.75" font-size="28.5px" textLength="47.0" lengthAdjust="spacingAndGlyphs">für</tspan>
+  <tspan x="928.0" y="2061.0" font-size="28.0px" textLength="57.5" lengthAdjust="spacingAndGlyphs">den</tspan>
+  <tspan x="994.5" y="2065.0" font-size="36.0px" textLength="226.5" lengthAdjust="spacingAndGlyphs">vorgesehenen</tspan>
+  <tspan x="1231.5" y="2061.0" font-size="28.0px" textLength="111.5" lengthAdjust="spacingAndGlyphs">Zweck</tspan>
+</text>
+<text x="192.5" y="2202.0" xml:space="preserve"> </text>
+<text x="192.5" y="2203.0">
+  <tspan x="192.5" y="2216.25" font-size="26.5px" textLength="38.5" lengthAdjust="spacingAndGlyphs">32</tspan>
+</text>
+</svg>

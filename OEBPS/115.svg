@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1546 2368"
+ width="1546" height="2368"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1546" height="2368" preserveAspectRatio="none" xlink:href="images/115.avif"/>
+<text x="608.0" y="597.0" xml:space="preserve"> </text>
+<text x="608.0" y="598.0">
+  <tspan x="608.0" y="633.0" font-size="69.0px" textLength="196.5" lengthAdjust="spacingAndGlyphs">TEIL</tspan>
+  <tspan x="836.5" y="632.75" font-size="69.5px" textLength="49.5" lengthAdjust="spacingAndGlyphs">2</tspan>
+  <tspan x="452.0" y="748.0" font-size="70.0px" textLength="128.0" lengthAdjust="spacingAndGlyphs">Die</tspan>
+  <tspan x="617.0" y="746.5" font-size="73.0px" textLength="430.5" lengthAdjust="spacingAndGlyphs">Methoden</tspan>
+  <tspan x="475.0" y="861.25" font-size="72.5px" textLength="135.0" lengthAdjust="spacingAndGlyphs">der</tspan>
+  <tspan x="645.0" y="861.75" font-size="72.5px" textLength="379.5" lengthAdjust="spacingAndGlyphs">Kontrolle</tspan>
+</text>
+</svg>

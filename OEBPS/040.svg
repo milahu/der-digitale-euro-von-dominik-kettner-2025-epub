@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1539 2352"
+ width="1539" height="2352"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1539" height="2352" preserveAspectRatio="none" xlink:href="images/040.avif"/>
+<text x="524.5" y="79.5" xml:space="preserve"> </text>
+<text x="524.5" y="80.5">
+  <tspan x="524.5" y="87.75" font-size="1.5px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="906.0" y="83.25" font-size="5.5px" textLength="5.0" lengthAdjust="spacingAndGlyphs">x</tspan>
+  <tspan x="825.0" y="158.5" font-size="2.0px" textLength="2.0" lengthAdjust="spacingAndGlyphs">a</tspan>
+  <tspan x="876.5" y="161.25" font-size="5.5px" textLength="3.0" lengthAdjust="spacingAndGlyphs">©</tspan>
+  <tspan x="1320.5" y="694.75" font-size="3.5px" textLength="2.0" lengthAdjust="spacingAndGlyphs">.</tspan>
+  <tspan x="564.0" y="1389.0" font-size="1.0px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="1405.5" y="1392.25" font-size="6.5px" textLength="8.0" lengthAdjust="spacingAndGlyphs">&gt;</tspan>
+  <tspan x="475.5" y="1632.25" font-size="3.5px" textLength="3.0" lengthAdjust="spacingAndGlyphs">x</tspan>
+  <tspan x="1235.0" y="1633.0" font-size="1.0px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="1405.0" y="1633.0" font-size="1.0px" textLength="1.0" lengthAdjust="spacingAndGlyphs">.</tspan>
+  <tspan x="1140.5" y="1645.0" font-size="4.0px" textLength="2.5" lengthAdjust="spacingAndGlyphs">.</tspan>
+  <tspan x="383.5" y="1838.5" font-size="4.0px" textLength="4.0" lengthAdjust="spacingAndGlyphs">“</tspan>
+  <tspan x="633.5" y="1835.0" font-size="1.0px" textLength="1.0" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="1338.0" y="1838.5" font-size="1.0px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="108.0" y="1929.75" font-size="1.5px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="1036.5" y="1933.75" font-size="3.5px" textLength="2.0" lengthAdjust="spacingAndGlyphs">.</tspan>
+  <tspan x="1134.0" y="2160.75" font-size="3.5px" textLength="2.5" lengthAdjust="spacingAndGlyphs">.</tspan>
+</text>
+</svg>

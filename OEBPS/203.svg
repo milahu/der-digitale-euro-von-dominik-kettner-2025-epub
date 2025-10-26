@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1537 2363"
+ width="1537" height="2363"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1537" height="2363" preserveAspectRatio="none" xlink:href="images/203.avif"/>
+<text x="577.0" y="596.0" xml:space="preserve"> </text>
+<text x="577.0" y="597.0">
+  <tspan x="577.0" y="632.0" font-size="69.0px" textLength="198.0" lengthAdjust="spacingAndGlyphs">TEIL</tspan>
+  <tspan x="806.5" y="632.25" font-size="70.5px" textLength="48.0" lengthAdjust="spacingAndGlyphs">3</tspan>
+  <tspan x="207.0" y="748.5" font-size="70.0px" textLength="142.0" lengthAdjust="spacingAndGlyphs">Der</tspan>
+  <tspan x="381.0" y="756.5" font-size="93.0px" textLength="248.5" lengthAdjust="spacingAndGlyphs">große</tspan>
+  <tspan x="666.5" y="746.75" font-size="73.5px" textLength="179.0" lengthAdjust="spacingAndGlyphs">Plan</tspan>
+  <tspan x="882.5" y="746.75" font-size="73.5px" textLength="357.0" lengthAdjust="spacingAndGlyphs">dahinter</tspan>
+</text>
+</svg>

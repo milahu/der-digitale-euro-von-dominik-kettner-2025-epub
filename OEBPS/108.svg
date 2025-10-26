@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1523 2346"
+ width="1523" height="2346"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1523" height="2346" preserveAspectRatio="none" xlink:href="images/108.avif"/>
+<text x="72.5" y="2065.0" xml:space="preserve"> </text>
+<text x="72.5" y="2066.0">
+  <tspan x="72.5" y="2070.5" font-size="9.0px" textLength="61.5" lengthAdjust="spacingAndGlyphs">EL</tspan>
+  <tspan x="145.0" y="2071.5" font-size="7.0px" textLength="67.5" lengthAdjust="spacingAndGlyphs">=e</tspan>
+  <tspan x="328.5" y="2070.0" font-size="4.0px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="911.0" y="2068.75" font-size="5.5px" textLength="8.0" lengthAdjust="spacingAndGlyphs">-</tspan>
+</text>
+</svg>

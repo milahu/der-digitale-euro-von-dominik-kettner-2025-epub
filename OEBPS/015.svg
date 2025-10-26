@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1562 2373"
+ width="1562" height="2373"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1562" height="2373" preserveAspectRatio="none" xlink:href="images/015.avif"/>
+<text x="635.5" y="589.5" xml:space="preserve"> </text>
+<text x="635.5" y="590.5">
+  <tspan x="635.5" y="625.0" font-size="69.0px" textLength="195.5" lengthAdjust="spacingAndGlyphs">TEIL</tspan>
+  <tspan x="866.0" y="625.0" font-size="69.0px" textLength="30.0" lengthAdjust="spacingAndGlyphs">1</tspan>
+  <tspan x="555.0" y="740.5" font-size="69.0px" textLength="127.5" lengthAdjust="spacingAndGlyphs">Die</tspan>
+  <tspan x="717.5" y="738.5" font-size="73.0px" textLength="286.5" lengthAdjust="spacingAndGlyphs">Gefahr</tspan>
+</text>
+</svg>

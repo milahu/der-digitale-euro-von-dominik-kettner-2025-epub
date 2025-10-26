@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1522 2340"
+ width="1522" height="2340"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1522" height="2340" preserveAspectRatio="none" xlink:href="images/204.avif"/>
+<text x="147.5" y="1707.5" xml:space="preserve"> </text>
+<text x="147.5" y="1708.5">
+  <tspan x="206.5" y="1709.75" font-size="2.5px" textLength="3.0" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="240.5" y="1718.25" font-size="1.5px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="454.5" y="1709.75" font-size="1.5px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="676.0" y="1709.25" font-size="1.5px" textLength="1.5" lengthAdjust="spacingAndGlyphs">I</tspan>
+  <tspan x="827.5" y="1718.25" font-size="1.5px" textLength="2.0" lengthAdjust="spacingAndGlyphs">.</tspan>
+  <tspan x="1041.0" y="1711.25" font-size="2.5px" textLength="2.5" lengthAdjust="spacingAndGlyphs">8</tspan>
+  <tspan x="1151.5" y="1714.5" font-size="11.0px" textLength="90.5" lengthAdjust="spacingAndGlyphs">A</tspan>
+  <tspan x="1392.0" y="1714.25" font-size="10.5px" textLength="33.5" lengthAdjust="spacingAndGlyphs">TT</tspan>
+</text>
+</svg>
